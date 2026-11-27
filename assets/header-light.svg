@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-labelledby="t d">
+  <title id="t">Pragadeesh</title>
+  <desc id="d">Software developer building the LEVI app ecosystem, across web, desktop and mobile, plus applied machine learning.</desc>
+  <rect x="0.5" y="0.5" width="899" height="199" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="56" y="98" fill="#1f2328" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="600" letter-spacing="-0.5">Pragadeesh</text>
+  <rect x="58" y="118" width="40" height="3" rx="1.5" fill="#0969da"/>
+  <text x="56" y="152" fill="#59636e" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="18">Software developer · Web, desktop &amp; mobile · Applied AI</text>
+  <text x="844" y="56" text-anchor="end" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">@Pragadeesh-asp</text>
+</svg>

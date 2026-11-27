@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="168" viewBox="0 0 440 168" role="img" aria-labelledby="t d">
+  <title id="t">LEVI Command Center</title>
+  <desc id="d">AI-powered desktop workspace for managing projects, AI accounts, usage and productivity. Stack: Rust. Status: Private · Coming Soon.</desc>
+  <rect x="0.5" y="0.5" width="439" height="167" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="24" y="24" width="24" height="3" rx="1.5" fill="#0969da"/>
+  <text x="24" y="54" fill="#1f2328" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" letter-spacing="-0.2">LEVI Command Center</text>
+  <text x="416" y="30" text-anchor="end" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Private · Coming Soon</text>
+  <text x="24" y="82" fill="#59636e" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">AI-powered desktop workspace for managing</text><text x="24" y="102" fill="#59636e" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="14">projects, AI accounts, usage and productivity.</text>
+  <rect x="24" y="122" width="50" height="24" rx="12" fill="#f6f8fa" stroke="#d0d7de"/><text x="49.0" y="138" text-anchor="middle" fill="#1f2328" font-family="Inter, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Rust</text>
+</svg>
